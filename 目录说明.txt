@@ -1,0 +1,19 @@
+JX3AutoNav 交接包
+==================
+
+README_交接文档.md    ← 先看这个（需求、代码结构、坑、待办）
+src/                  ← 全部源码 + 编译脚本
+    main.cpp  gui.cpp  gui.h  app.rc  app.manifest
+    build.sh  (Linux + mingw-w64)
+    build.bat (Windows + MinGW-w64)
+JX3AutoNav.exe        ← 已编译的 v2.0（可直接替换到旧运行目录）
+config.ini.example    ← 完整注释的配置模板
+
+运行所需但不在包内（避免重复体积）：
+    interception.dll / Drivers/ / engine/（RapidOCR-json.exe + models）
+    → 直接复用用户机器上现有的运行目录，只需覆盖 JX3AutoNav.exe
+
+快速上手：
+    1) cd src && ./build.sh          # 或 Windows 下双击 build.bat
+    2) 把生成的 JX3AutoNav.exe 复制到运行目录（含 engine/ 与 interception.dll）
+    3) 双击运行，游戏内按 ~ 启动
